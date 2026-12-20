@@ -31,7 +31,7 @@ function makeDepartures(from, to, date) {
     duration: matchingRoute.duration,
     fare,
     seatsLeft: Math.max(4, capacity - index * 7 - 3),
-    operator: 'Ruta Express',
+    operator: 'Eazi Express',
     routeFrom,
     routeTo,
   }))
@@ -69,7 +69,7 @@ function EntryPage() {
     event.preventDefault()
     const form = new FormData(event.currentTarget)
     const ticket = {
-      reference: `RT-${Date.now().toString().slice(-6)}`,
+      reference: `EZ-${Date.now().toString().slice(-6)}`,
       passenger: form.get('passenger').trim(),
       phone: form.get('phone').trim(),
       trip: selectedTrip,
@@ -78,8 +78,8 @@ function EntryPage() {
     }
 
     try {
-      const previousBookings = JSON.parse(localStorage.getItem('ruta-demo-bookings') || '[]')
-      localStorage.setItem('ruta-demo-bookings', JSON.stringify([ticket, ...previousBookings]))
+      const previousBookings = JSON.parse(localStorage.getItem('Eazi-demo-bookings') || '[]')
+      localStorage.setItem('Eazi-demo-bookings', JSON.stringify([ticket, ...previousBookings]))
     } catch {
       // The confirmation still works when browser storage is unavailable.
     }
@@ -102,9 +102,9 @@ function EntryPage() {
         />
         <div className="entry-hero-shade" />
         <header className="entry-header">
-          <a className="entry-brand" href="#top" aria-label="Ruta home">
+          <a className="entry-brand" href="#top" aria-label="Eazi home">
             <span className="entry-brand-mark">R</span>
-            <span>ruta<small>MOVE WITH EASE</small></span>
+            <span>Eazi<small>MOVE WITH EASE</small></span>
           </a>
           <nav className="entry-nav" aria-label="Main navigation">
             <a href="#how-it-works">How it works</a>
@@ -118,8 +118,8 @@ function EntryPage() {
           <div className="entry-intro">
             <span className="entry-eyebrow"><i /> INTERCITY TRAVEL, MADE SIMPLE</span>
             <h1>Rwanda is closer<br />than you think.</h1>
-            <p>Find your bus, book your seat, and get moving. Ruta brings trusted intercity journeys together in one easy place.</p>
-            <a className="entry-text-link" href="#how-it-works">Get to know Ruta <span aria-hidden="true">↓</span></a>
+            <p>Find your bus, book your seat, and get moving. Eazi brings trusted intercity journeys together in one easy place.</p>
+            <a className="entry-text-link" href="#how-it-works">Get to know Eazi <span aria-hidden="true">↓</span></a>
           </div>
 
           <form className="entry-search" onSubmit={handleSearch}>
@@ -184,7 +184,7 @@ function EntryPage() {
         <div className="entry-about-intro">
           <span className="entry-eyebrow">A BETTER WAY TO GET THERE</span>
           <h2>One simple place<br />for the whole trip.</h2>
-          <p>Ruta helps passengers discover intercity bus routes and plan ahead, while giving transport operators one place to manage trips.</p>
+          <p>Eazi helps passengers discover intercity bus routes and plan ahead, while giving transport operators one place to manage trips.</p>
         </div>
         <div className="entry-steps">
           <article><span className="entry-step-number">01</span><div><h3>Choose your route</h3><p>See example departures between Rwanda's main towns.</p></div><span className="entry-step-arrow" aria-hidden="true">↗</span></article>
@@ -203,7 +203,7 @@ function EntryPage() {
         </div>
       </section>
 
-      <footer className="entry-footer"><a className="entry-brand entry-brand-dark" href="#top"><span className="entry-brand-mark">R</span><span>ruta<small>MOVE WITH EASE</small></span></a><span>© 2026 Ruta Mobility · Kigali, Rwanda</span><Link to="/dashboard">Operations portal <span aria-hidden="true">↗</span></Link></footer>
+      <footer className="entry-footer"><a className="entry-brand entry-brand-dark" href="#top"><span className="entry-brand-mark">R</span><span>Eazi<small>MOVE WITH EASE</small></span></a><span>© 2026 Eazi Mobility · Kigali, Rwanda</span><Link to="/dashboard">Operations portal <span aria-hidden="true">↗</span></Link></footer>
 
       {(selectedTrip || confirmation) && (
         <div className="entry-dialog-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closeDialog() }}>
