@@ -7,10 +7,10 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "rw.ruta.smartmobility"
+      "bundleIdentifier": "rw.eazi.mobility"
     },
     "android": {
-      "package": "rw.ruta.smartmobility"
+      "package": "rw.eazi.mobility"
     }
   }
 }
