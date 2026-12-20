@@ -1,6 +1,6 @@
-# Ruta Smart Mobility
+# Eazi Mobility
 
-Ruta is a single-repository bus mobility platform for Rwanda with three clients sharing one API and PostgreSQL database:
+Eazi is a single-repository bus mobility platform for Rwanda with three clients sharing one API and PostgreSQL database:
 
 - **Browser website:** React + Vite, for Chrome and other modern browsers.
 - **Android app:** Expo + React Native in `apps/mobile`.
