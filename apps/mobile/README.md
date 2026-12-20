@@ -1,6 +1,6 @@
-# Ruta mobile app (Android + iOS)
+# Eazi mobile app (Android + iOS)
 
-This Expo/React Native app is the mobile client in the Ruta monorepo and uses the same Express API as the browser app.
+This Expo/React Native app is the mobile client in the Eazi monorepo and uses the same Express API as the browser app.
 
 ## Run locally
 Requires Node.js 20+ and Expo Go or native build tooling.
