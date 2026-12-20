@@ -12,11 +12,11 @@ const navigation = [
 function Sidebar() {
   return (
     <aside className="sidebar">
-      <Link className="brand" to="/dashboard" aria-label="Ruta home">
-        <span className="brand-mark">R</span>
+      <Link className="brand" to="/dashboard" aria-label="Eazi home">
+        <span className="brand-mark">E</span>
         <span className="brand-copy">
-          <strong>ruta</strong>
-          <small>SMART MOBILITY</small>
+          <strong>Eazi</strong>
+          <small>MOVE WITH EASE</small>
         </span>
       </Link>
 
