@@ -1,6 +1,6 @@
-# Ruta deployment guide
+# Eazi deployment guide
 
-Ruta is one repository with three clients (browser, Android, iOS), one Express API, and one PostgreSQL database. All clients use the same deployed API and database.
+Eazi is one repository with three clients (browser, Android, iOS), one Express API, and one PostgreSQL database. All clients use the same deployed API and database.
 
 ## Before deployment
 
