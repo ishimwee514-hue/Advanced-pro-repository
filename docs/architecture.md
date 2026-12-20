@@ -1,6 +1,6 @@
-# Ruta architecture
+# Eazi architecture
 
-Ruta is an npm-workspaces monorepo with three clients sharing one Express API and PostgreSQL database.
+Eazi is an npm-workspaces monorepo with three clients sharing one Express API and PostgreSQL database.
 
 ```text
 frontend/       React + Vite browser application
