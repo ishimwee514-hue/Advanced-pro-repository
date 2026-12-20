@@ -1,5 +1,5 @@
 {
-  "name":"ruta","private":true,"version":"1.0.0","description":"Ruta mobility platform monorepo",
+  "name":"eazi","private":true,"version":"1.0.0","description":"Eazi mobility platform monorepo",
   "workspaces":["frontend","backend"],
   "scripts":{"dev":"npm run dev --workspace @ruta/frontend","dev:backend":"npm run dev --workspace @ruta/backend","start:backend":"npm run start --workspace @ruta/backend","build":"npm run build --workspace @ruta/frontend","test:backend":"npm run test --workspace @ruta/backend","preview":"npm run preview --workspace @ruta/frontend","db:generate":"npm run prisma:generate --workspace @ruta/backend","db:migrate":"npm run prisma:migrate --workspace @ruta/backend","db:migrate:deploy":"npm run prisma:migrate:deploy --workspace @ruta/backend","db:seed":"npm run seed --workspace @ruta/backend"},
   "repository":{"type":"git","url":"git+https://github.com/ishimwee514-hue/Advanced-pro-repository.git"},
