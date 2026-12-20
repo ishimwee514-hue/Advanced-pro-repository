@@ -16,7 +16,7 @@ function LoginPage() {
   return (
     <main className="login-page">
       <section className="login-visual">
-        <a className="brand login-brand" href="/dashboard"><span className="brand-mark">R</span><span className="brand-copy"><strong>ruta</strong><small>SMART MOBILITY</small></span></a>
+        <a className="brand login-brand" href="/dashboard"><span className="brand-mark">E</span><span className="brand-copy"><strong>Eazi</strong><small>SMART MOBILITY</small></span></a>
         <div className="login-message">
           <span className="banner-kicker">MOVE YOUR WORLD</span>
           <h1>Better journeys,<br />connected.</h1>
@@ -27,8 +27,8 @@ function LoginPage() {
       </section>
       <section className="login-form-side">
         <div className="login-form-wrap">
-          <div className="mobile-brand brand"><span className="brand-mark">R</span><span className="brand-copy"><strong>ruta</strong><small>SMART MOBILITY</small></span></div>
-          <span className="eyebrow">WELCOME TO RUTA</span>
+          <div className="mobile-brand brand"><span className="brand-mark">E</span><span className="brand-copy"><strong>Eazi</strong><small>SMART MOBILITY</small></span></div>
+          <span className="eyebrow">WELCOME TO EAZI</span>
           <h2>Sign in to your workspace</h2>
           <p className="login-intro">Choose a demo role to explore the starter experience.</p>
           <form onSubmit={handleSubmit}>
